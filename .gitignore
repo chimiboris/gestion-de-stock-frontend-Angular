@@ -6,6 +6,9 @@ node_modules/
 # Angular build
 dist/
 .angular/
+node_modules/
+*.log
+
 
 # Logs
 npm-debug.log
